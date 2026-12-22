@@ -4,6 +4,15 @@ A **Python Tkinter desktop application** with **MySQL backend** for managing rai
 This system allows clients to **view trains, book tickets, and check seat availability**, while admins can **manage trains, routes, and all bookings** seamlessly. Perfect for simulating a complete railway management workflow!  
 
 ---
+## Contributors
+
+This project was developed collaboratively.
+
+- **Abdul Rahman** – Primary development and overall project implementation.
+- **Karthikeyan Rajiv** – Contributed to SQL queries, database design and MySQL integration.
+
+Both contributors participated in developing the Railway Management System.
+---
 
 ##  Features
 
